@@ -10,7 +10,7 @@ npm install vue-gooey
 
 ## Usage
 
-Wrap the shapes you want to blob together in `<VueGooey>`. The effect shows when shapes get close to each other, so move them around. Plain CSS keyframes are enough:
+Wrap the shapes you want to blob together in `<Gooey>`. The effect shows when shapes get close to each other, so move them around. Plain CSS keyframes are enough:
 
 <script setup lang="ts">
 import DottedLoader from './examples/DottedLoader.vue'

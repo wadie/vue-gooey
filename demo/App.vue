@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { VueGooey, type GooeyIntensity } from '../src'
+import { Gooey, type GooeyIntensity } from '../src'
 
 const levels: GooeyIntensity[] = ['weak', 'medium', 'strong']
 const intensity = ref<GooeyIntensity>('strong')
@@ -19,7 +19,7 @@ const composite = ref(false)
   </fieldset>
   <label><input v-model="composite" type="checkbox" /> composite</label>
 
-  <VueGooey :intensity="intensity" :composite="composite">
+  <Gooey :intensity="intensity" :composite="composite">
     <svg width="256" height="256" role="img" aria-label="Rotating gooey loader">
       <g class="spin">
         <circle cx="50%" cy="30%" r="24" fill="blueviolet" />
@@ -30,7 +30,7 @@ const composite = ref(false)
         <circle class="spin-fast" cx="50%" cy="70%" r="24" fill="hotpink" />
       </g>
     </svg>
-  </VueGooey>
+  </Gooey>
 </template>
 
 <style>

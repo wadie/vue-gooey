@@ -1,11 +1,11 @@
 import { expect, test } from 'vitest'
 import { createSSRApp, h } from 'vue'
 import { renderToString } from 'vue/server-renderer'
-import { VueGooey } from './index'
+import { Gooey } from './index'
 
 const render = (...instances: Record<string, unknown>[]) =>
   renderToString(
-    createSSRApp({ render: () => instances.map((props) => h(VueGooey, props, () => 'slot content')) }),
+    createSSRApp({ render: () => instances.map((props) => h(Gooey, props, () => 'slot content')) }),
   )
 
 test.each([

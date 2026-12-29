@@ -20,16 +20,16 @@ npm install vue-gooey
 
 ```vue
 <script setup lang="ts">
-import { VueGooey } from 'vue-gooey'
+import { Gooey } from 'vue-gooey'
 </script>
 
 <template>
-  <VueGooey intensity="strong">
+  <Gooey intensity="strong">
     <svg width="200" height="120">
       <circle cx="75" cy="60" r="28" fill="hotpink" />
       <circle cx="125" cy="60" r="28" fill="blueviolet" />
     </svg>
-  </VueGooey>
+  </Gooey>
 </template>
 ```
 

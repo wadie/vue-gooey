@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { VueGooey } from 'vue-gooey'
+import { Gooey } from 'vue-gooey'
 
 const blobs = [
   { r: 42, fill: 'lightseagreen', duration: '12s', x: '-12.5%', y: '-12.5%' },
@@ -10,7 +10,7 @@ const blobs = [
 </script>
 
 <template>
-  <VueGooey intensity="strong">
+  <Gooey intensity="strong">
     <svg width="256" height="256" role="img" aria-label="Morphing green blob">
       <g>
         <circle
@@ -25,7 +25,7 @@ const blobs = [
         />
       </g>
     </svg>
-  </VueGooey>
+  </Gooey>
 </template>
 
 <style scoped>

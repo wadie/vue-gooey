@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import { VueGooey } from 'vue-gooey'
+import { Gooey } from 'vue-gooey'
 </script>
 
 <template>
-  <VueGooey>
+  <Gooey>
     <svg width="256" height="128" role="img" aria-label="Loading">
       <g>
         <circle class="dot" cx="25%" cy="50%" r="20" fill="darkorchid" />
@@ -11,7 +11,7 @@ import { VueGooey } from 'vue-gooey'
         <circle class="dot" cx="65%" cy="50%" r="20" fill="rebeccapurple" />
       </g>
     </svg>
-  </VueGooey>
+  </Gooey>
 </template>
 
 <style scoped>

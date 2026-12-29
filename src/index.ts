@@ -1,2 +1,2 @@
-export { default as VueGooey } from './VueGooey.vue'
+export { default as Gooey } from './Gooey.vue'
 export type { GooeyIntensity } from './types'
