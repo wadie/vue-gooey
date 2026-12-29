@@ -37,7 +37,9 @@
     "test": "vitest run",
     "build": "vite build && vue-tsc -p tsconfig.build.json",
     "typecheck": "vue-tsc --noEmit",
-    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+    "prepublishOnly": "npm run typecheck && npm test && npm run build",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs"
   },
   "peerDependencies": {
     "vue": "^3.5.0"
@@ -46,8 +48,10 @@
     "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "^6.0.3",
     "vite": "^8.4.6",
+    "vitepress": "2.0.0-alpha.21",
     "vitest": "^5.1.2",
     "vue": "^3.5.48",
     "vue-tsc": "^3.4.5"
-  }
+  },
+  "homepage": "https://vue-gooey.netlify.app"
 }

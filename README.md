@@ -1,4 +1,4 @@
-# vue-gooey
+# vue-gooey [![npm version](https://img.shields.io/npm/v/vue-gooey.svg)](https://www.npmjs.com/package/vue-gooey) [![StackBlitz](https://img.shields.io/badge/stackblitz-online-orange.svg)](https://stackblitz.com/github/wadie/vue-gooey?file=demo/App.vue)
 
 > The gooey effect for Vue 3, used for shape blobbing / metaballs 🧽
 
@@ -7,6 +7,8 @@
 </p>
 
 A Vue port of [ngx-gooey](https://github.com/wadie/ngx-gooey). No dependencies, typed, and works with server-side rendering. Requires Vue 3.5 or later.
+
+[Documentation and examples](https://vue-gooey.netlify.app)
 
 ## Install
 
@@ -56,6 +58,7 @@ npm install
 npm run dev    # demo
 npm test
 npm run build
+npm run docs:dev
 ```
 
 ## Related
