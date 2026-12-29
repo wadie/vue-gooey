@@ -1,0 +1,53 @@
+{
+  "name": "vue-gooey",
+  "version": "0.1.0",
+  "description": "The gooey effect for Vue 3, used for shape blobbing / metaballs",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Wadie",
+    "email": "1206307+wadie@users.noreply.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wadie/vue-gooey.git"
+  },
+  "bugs": "https://github.com/wadie/vue-gooey/issues",
+  "keywords": [
+    "vue",
+    "vue3",
+    "vue component",
+    "gooey",
+    "metaballs",
+    "svg filter"
+  ],
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "dev": "vite demo --config vite.config.ts",
+    "test": "vitest run",
+    "build": "vite build && vue-tsc -p tsconfig.build.json",
+    "typecheck": "vue-tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "vue": "^3.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2",
+    "vue": "^3.5.48",
+    "vue-tsc": "^3.4.5"
+  }
+}
